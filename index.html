@@ -1,0 +1,51 @@
+# Save this file as generate_site.py on your computer and run it
+poem_html_content = """<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ethereal Verses | A Poetry Portfolio</title>
+    <style>
+        body {
+            background-image: linear-gradient(rgba(255, 240, 243, 0.4), rgba(255, 240, 243, 0.4)), url('https://unsplash.com');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #2c2525;
+            font-family: 'Georgia', serif;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .poem-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 8px;
+            border: 1px solid #ff2a6d;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        h1 { color: #ff2a6d; font-style: italic; }
+        p { white-space: pre-line; line-height: 1.8; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 style="font-size: 3rem; color: #2c2525;">Ethereal Verses</h1>
+        <p style="color: #ff2a6d; letter-spacing: 2px;">CURATED WITH PYTHON</p>
+    </header>
+
+    <div class="poem-card">
+        <h1>Sipping the Sun</h1>
+        <p>Silk mornings drape across the floor,
+        Unhurried steps toward the kitchen door.
+        The scent of espresso, a slow-turning page,
+        Stepping completely outside of the cage.</p>
+    </div>
+</body>
+</html>"""
+
+# This line creates the actual index.html file browsers can read
+with open("index.html", "w", encoding="utf-8") as file:
+    file.write(poem_html_content)
+
+print("Success! 'index.html' has been generated. You can now upload it to GitHub.")
